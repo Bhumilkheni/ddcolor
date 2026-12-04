@@ -1,0 +1,20 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+motor>=3.4
+python-dotenv>=1.0
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.0
+torch>=2.0
+torchvision>=0.15
+huggingface_hub>=0.23
+# --- DDColor / basicsr runtime deps (needed by the cloned DDColor repo) ---
+timm
+einops
+tqdm
+pyyaml
+scipy
+scikit-image
+lmdb
+requests
